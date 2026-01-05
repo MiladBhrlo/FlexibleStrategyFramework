@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/InvoiceValidator/InvoiceValidator.csproj" />
+    <Project Path="samples/PaymentProcessor/PaymentProcessor.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/FlexibleStrategyFramework.Abstractions/FlexibleStrategyFramework.Abstractions.csproj" />
+    <Project Path="src/FlexibleStrategyFramework.Core/FlexibleStrategyFramework.Core.csproj" />
+    <Project Path="src/FlexibleStrategyFramework.Extensions.DynamicScripting/FlexibleStrategyFramework.Extensions.DynamicScripting.csproj" />
+    <Project Path="src/FlexibleStrategyFramework.Extensions.Monitoring/FlexibleStrategyFramework.Extensions.Monitoring.csproj" />
+    <Project Path="src/FlexibleStrategyFramework.SourceGenerators/FlexibleStrategyFramework.SourceGenerators.csproj" />
+    <Project Path="src/FlexibleStrategyFramework/FlexibleStrategyFramework.csproj" />
+  </Folder>
+</Solution>

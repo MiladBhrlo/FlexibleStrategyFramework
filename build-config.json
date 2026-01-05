@@ -1,0 +1,33 @@
+{
+  "projects": {
+    "framework": [
+      "src/FlexibleStrategyFramework.Abstractions/FlexibleStrategyFramework.Abstractions.csproj",
+      "src/FlexibleStrategyFramework.Core/FlexibleStrategyFramework.Core.csproj",
+      "src/FlexibleStrategyFramework.Extensions.DependencyInjection/FlexibleStrategyFramework.Extensions.DependencyInjection.csproj",
+      "src/FlexibleStrategyFramework.Extensions.DynamicScripting/FlexibleStrategyFramework.Extensions.DynamicScripting.csproj",
+      "src/FlexibleStrategyFramework.Extensions.Monitoring/FlexibleStrategyFramework.Extensions.Monitoring.csproj",
+      "src/FlexibleStrategyFramework.Extensions.Storage.Json/FlexibleStrategyFramework.Extensions.Storage.Json.csproj",
+      "src/FlexibleStrategyFramework.Extensions.Storage.Database/FlexibleStrategyFramework.Extensions.Storage.Database.csproj",
+      "src/FlexibleStrategyFramework/FlexibleStrategyFramework.csproj"
+    ],
+    "sourceGenerators": [
+      "src/FlexibleStrategyFramework.SourceGenerators/FlexibleStrategyFramework.SourceGenerators.csproj"
+    ],
+    "tests": [
+      "tests/FlexibleStrategyFramework.Core.Tests/FlexibleStrategyFramework.Core.Tests.csproj",
+      "tests/FlexibleStrategyFramework.Extensions.Tests/FlexibleStrategyFramework.Extensions.Tests.csproj"
+    ],
+    "samples": [
+      "samples/PaymentProcessor/PaymentProcessor.csproj",
+      "samples/InvoiceValidator/InvoiceValidator.csproj",
+      "samples/ReportGenerator/ReportGenerator.csproj",
+      "samples/WorkflowEngine/WorkflowEngine.csproj",
+      "samples/DynamicStrategies/DynamicStrategies.csproj"
+    ]
+  },
+  "packExclusions": [
+    "SourceGenerators",
+    "Tests",
+    "Samples"
+  ]
+}

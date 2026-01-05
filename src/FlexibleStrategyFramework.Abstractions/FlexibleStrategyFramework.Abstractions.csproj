@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+
+    <LangVersion>latest</LangVersion>
+    <PackageId>FlexibleStrategyFramework.Abstractions</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>milad.bahrlo</Authors>
+    <Company>BornWish</Company>
+    <Description>Abstractions for Flexible Strategy Framework - A generic, domain-independent strategy pattern framework</Description>
+    <PackageTags>strategy; pattern; pipeline; workflow; abstractions</PackageTags>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/yourusername/FlexibleStrategyFramework</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\icon.png" Pack="true" PackagePath="\" />
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>
