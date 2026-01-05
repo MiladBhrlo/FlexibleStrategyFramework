@@ -1,7 +1,10 @@
 <Solution>
   <Folder Name="/samples/">
+    <Project Path="samples/DynamicStrategies/DynamicStrategies.csproj" />
     <Project Path="samples/InvoiceValidator/InvoiceValidator.csproj" />
     <Project Path="samples/PaymentProcessor/PaymentProcessor.csproj" />
+    <Project Path="samples/ReportGenerator/ReportGenerator.csproj" />
+    <Project Path="samples/WorkflowEngine/WorkflowEngine.csproj" />
   </Folder>
   <Folder Name="/src/">
     <Project Path="src/FlexibleStrategyFramework.Abstractions/FlexibleStrategyFramework.Abstractions.csproj" />

@@ -7,12 +7,17 @@
 
     <LangVersion>latest</LangVersion>
     <PackageId>FlexibleStrategyFramework.Extensions.Monitoring</PackageId>
-    <Version>1.0.0</Version>
-    <Authors>YourName</Authors>
+    <Version>1.1.0</Version>
+    <Authors>milad baharlo</Authors>
+    <Company>Bornwish</Company>
     <Description>Monitoring and metrics support for Flexible Strategy Framework</Description>
     <PackageTags>strategy; monitoring; metrics; telemetry; observability</PackageTags>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/MiladBhrlo/FlexibleStrategyFramework</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
   </PropertyGroup>
 
   <ItemGroup>

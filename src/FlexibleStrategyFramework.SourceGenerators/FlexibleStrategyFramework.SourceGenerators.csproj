@@ -9,7 +9,13 @@
     <EnforceExtendedAnalyzerRules>true</EnforceExtendedAnalyzerRules>
     <IsPackable>false</IsPackable>
     <PackageId>FlexibleStrategyFramework.SourceGenerators</PackageId>
-    <Version>1.0.0</Version>
+    <Version>1.1.0</Version>
+    <Authors>milad baharlo</Authors>
+    <Company>Bornwish</Company>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <RepositoryUrl>https://github.com/MiladBhrlo/FlexibleStrategyFramework</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
     <IncludeBuildOutput>false</IncludeBuildOutput>
   </PropertyGroup>
 

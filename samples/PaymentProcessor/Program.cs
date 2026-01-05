@@ -39,6 +39,7 @@ class Program
         // Register other services
         services.AddSingleton<IPaymentGateway, MockPaymentGateway>();
         services.AddScoped<ProcessPaymentUseCase>();
+        services.AddScoped<AdvancedProcessPaymentUseCase>();
 
         // Build service provider
         var serviceProvider = services.BuildServiceProvider();
@@ -46,6 +47,7 @@ class Program
         // Create a scope
         using var scope = serviceProvider.CreateScope();
         var useCase = scope.ServiceProvider.GetRequiredService<ProcessPaymentUseCase>();
+        var advancedUseCase = scope.ServiceProvider.GetRequiredService<AdvancedProcessPaymentUseCase>();
 
         // Test payment requests
         var testRequests = new[]
@@ -114,6 +116,9 @@ class Program
 
             Console.WriteLine();
         }
+
+        Console.WriteLine("=== Advanced Strategy Selector Example ===");
+        await advancedUseCase.ExecuteAsync();
 
         Console.WriteLine("=== Sample Completed ===");
         Console.ReadKey();

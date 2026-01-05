@@ -16,4 +16,8 @@
     <ProjectReference Include="..\..\src\FlexibleStrategyFramework.Extensions.DynamicScripting\FlexibleStrategyFramework.Extensions.DynamicScripting.csproj" />
     <ProjectReference Include="..\..\src\FlexibleStrategyFramework\FlexibleStrategyFramework.csproj" />
   </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Scripts\" />
+  </ItemGroup>
 </Project>

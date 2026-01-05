@@ -9,9 +9,8 @@ public class ProcessPaymentUseCase
     private readonly IStrategyPipeline<PaymentContext> _pipeline;
     private readonly ILogger<ProcessPaymentUseCase> _logger;
 
-    public ProcessPaymentUseCase(
-        IStrategyPipeline<PaymentContext> pipeline,
-        ILogger<ProcessPaymentUseCase> logger)
+    public ProcessPaymentUseCase(IStrategyPipeline<PaymentContext> pipeline,
+                                 ILogger<ProcessPaymentUseCase> logger)
     {
         _pipeline = pipeline;
         _logger = logger;

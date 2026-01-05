@@ -50,10 +50,9 @@ public class StrategyBuilder<TContext> where TContext : IContext
     /// <param name="stepName">Step name</param>
     /// <param name="executeFunc">Execution function</param>
     /// <returns>This builder</returns>
-    public StrategyBuilder<TContext> AddStep(
-        string stepName,
-        Func<TContext, Task<StepResult>> executeFunc,
-        int priority = 100)
+    public StrategyBuilder<TContext> AddStep(string stepName,
+                                             Func<TContext, Task<StepResult>> executeFunc,
+                                             int priority = 100)
     {
         var step = new DelegateStrategyStep<TContext>(stepName, executeFunc)
         {
@@ -122,9 +121,8 @@ public class DelegateStrategyStep<TContext> : IStrategyStep<TContext>
     /// <summary>
     /// Initializes a new instance of DelegateStrategyStep
     /// </summary>
-    public DelegateStrategyStep(
-        string stepName,
-        Func<TContext, Task<StepResult>> executeFunc)
+    public DelegateStrategyStep(string stepName,
+                                Func<TContext, Task<StepResult>> executeFunc)
     {
         StepName = stepName;
         _executeFunc = executeFunc;

@@ -123,12 +123,11 @@ public class StrategyPipeline<TContext> : IStrategyPipeline<TContext>
             .ToList();
     }
 
-    private async Task ExecuteSequentialAsync(
-        List<IStrategyStep<TContext>> strategies,
-        TContext context,
-        PipelineResult<TContext> result,
-        PipelineConfiguration configuration,
-        CancellationToken cancellationToken)
+    private async Task ExecuteSequentialAsync(List<IStrategyStep<TContext>> strategies,
+                                              TContext context,
+                                              PipelineResult<TContext> result,
+                                              PipelineConfiguration configuration,
+                                              CancellationToken cancellationToken)
     {
         foreach (var strategy in strategies)
         {

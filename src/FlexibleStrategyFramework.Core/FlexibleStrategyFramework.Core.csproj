@@ -7,14 +7,16 @@
 
     <LangVersion>latest</LangVersion>
     <PackageId>FlexibleStrategyFramework.Core</PackageId>
-    <Version>1.0.0</Version>
-    <Authors>YourName</Authors>
-    <Company>YourCompany</Company>
+    <Version>1.1.0</Version>
+    <Authors>milad baharlo</Authors>
+    <Company>Bornwish</Company>
     <Description>Core implementation of Flexible Strategy Framework - A generic, domain-independent strategy pattern framework</Description>
     <PackageTags>strategy; pattern; pipeline; workflow; ddd</PackageTags>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <RepositoryUrl>https://github.com/MiladBhrlo/FlexibleStrategyFramework</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageIcon>icon.png</PackageIcon>
   </PropertyGroup>
 
   <ItemGroup>

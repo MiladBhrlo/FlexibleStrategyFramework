@@ -7,9 +7,9 @@
     
     <LangVersion>latest</LangVersion>
     <PackageId>FlexibleStrategyFramework</PackageId>
-    <Version>1.0.0</Version>
-    <Authors>YourName</Authors>
-    <Company>YourCompany</Company>
+    <Version>1.1.0</Version>
+    <Authors>milad baharlo</Authors>
+    <Company>Bornwish</Company>
     <Description>A generic, domain-independent strategy pattern framework for .NET with pipeline support, dynamic scripting, and monitoring</Description>
     <PackageTags>strategy; pattern; pipeline; workflow; ddd; domain-driven-design; javascript; lua; monitoring</PackageTags>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
